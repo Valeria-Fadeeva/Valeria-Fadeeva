@@ -1,6 +1,6 @@
 # ⚡ Core OS Architect & Full-Stack AI-Driven Engineer
 
-- 👩 **About Me:** Tech Lead and infrastructure architect with 22 years of hands-on experience in Linux systems engineering, low-level optimization, and automation.
+- 👩 **About Me:** Principal Systems & AI Architect with 22 years of hands-on experience in Linux systems engineering, low-level optimization, and automation.
 - 🚀 **AI-Driven Edge:** Specializing in AI-assisted development pipelines and local LLM orchestration (`llama.cpp` + ROCm/HIP, `Qwen 3.8 Flash Next` inference on custom optimized environments).
 - ⚙️ **Core Focus:** Building high-performance system software (Rust), automated deployment architectures (DevOps, Docker, PKGBUILD), and cross-platform native interfaces (Flutter/Dart).
 - 📍 **Location:** Russia, Yekaterinburg
